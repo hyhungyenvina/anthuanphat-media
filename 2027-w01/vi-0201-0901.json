@@ -1,0 +1,351 @@
+[
+ {
+  "file": "2027-01-02_xuong-thue-tinh-co2_vi",
+  "date": "2027-01-02",
+  "time": "11:30 GMT+07:00",
+  "youtube_title": "Xưởng thuê, trả điện chung: tính CO2 thế nào?",
+  "youtube_description": "Xưởng thuê không có hóa đơn điện riêng: ưu tiên công tơ phụ, nếu không có thì chia theo tỷ lệ diện tích rồi nhân hệ số lưới điện 0,6187 kg CO2/kWh. Ví dụ minh họa: 10.000 kWh khoảng 6,2 tấn CO2.\nkiemtracarbon.com là công cụ lập báo cáo, không phải đơn vị thẩm định.\nNguồn: https://www.epa.gov/sites/default/files/2020-12/documents/electricityemissions.pdf\nThông tin tham khảo, không phải tư vấn pháp lý.\nGiọng đọc tổng hợp bằng AI (VieNeu-TTS, mã nguồn mở).\nAn Thuận Phát Vina, kênh Đầu tư xanh & Công nghệ. #tinhCO2 #chuxuong #shorts",
+  "script": {
+   "title": "Hỏi đáp",
+   "source": "Nguồn: EPA, hướng dẫn tính phát thải từ điện; Công văn 11232/BNNMT-BĐKH. Thông tin tham khảo.",
+   "scenes": [
+    {
+     "big": "Xưởng thuê, trả điện chung: tính CO2 sao?",
+     "small": "Không có hóa đơn đứng tên mình",
+     "say": "Xưởng đi thuê, trả tiền điện chung với chủ nhà, thì tính CO hai thế nào?"
+    },
+    {
+     "big": "Trước hết, hỏi số đo thật",
+     "small": "Công tơ phụ hoặc hóa đơn tổng",
+     "say": "Trước hết, hãy hỏi chủ nhà có công tơ phụ không. Số đo thật luôn tốt hơn số ước tính."
+    },
+    {
+     "big": "Không có? Chia theo diện tích",
+     "small": "Điện cả khu × tỷ lệ diện tích thuê",
+     "say": "Nếu không có, anh chị lấy tổng điện của cả khu, nhân với tỷ lệ diện tích mình thuê."
+    },
+    {
+     "big": "Thuê 25%: 10.000 kWh",
+     "small": "Ví dụ: cả khu dùng 40.000 kWh một tháng",
+     "say": "Ví dụ cả khu dùng bốn mươi nghìn ki lô oát giờ một tháng. Anh chị thuê một phần tư, thì phần của mình là mười nghìn."
+    },
+    {
+     "big": "Khoảng 6,2 tấn CO2 một tháng",
+     "small": "10.000 kWh × 0,6187 kg",
+     "say": "Nhân với hệ số lưới điện, ra khoảng sáu phẩy hai tấn CO hai mỗi tháng."
+    },
+    {
+     "big": "Ghi rõ: số ước tính",
+     "small": "Thử tại kiemtracarbon.com, công cụ lập báo cáo, không phải đơn vị thẩm định",
+     "say": "Nhớ ghi rõ đây là số ước tính theo diện tích. Anh chị có thể tính thử tại kiểm tra carbon chấm com. Đây là công cụ lập báo cáo, không phải đơn vị thẩm định."
+    }
+   ]
+  }
+ },
+ {
+  "file": "2027-01-03_diem-tin-tuan_vi",
+  "date": "2027-01-03",
+  "time": "11:30 GMT+07:00",
+  "youtube_title": "Điểm tin tuần: thép Ai Cập, EUDR, nhãn năng lượng vật liệu",
+  "youtube_description": "Ba tin, cập nhật đến 30/12/2026: EU hạ mức CO2 mặc định của thép Ai Cập từ 1/1/2027 (Quy định (EU) 2026/2865); EUDR áp dụng từ 30/12/2026; Thông tư 81/2026/TT-BXD về dán nhãn năng lượng vật liệu xây dựng, mốc 2029 và 2031.\nNguồn: https://www.steelorbis.com/steel-news/latest-news/eu-sets-substantially-lower-cbam-default-values-for-egyptian-steel-from-2027-1501144.htm ; https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation_en ; https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/81-bxd.signed.pdf\nThông tin tham khảo, không phải tư vấn pháp lý.\nGiọng đọc tổng hợp bằng AI (VieNeu-TTS, mã nguồn mở).\nAn Thuận Phát Vina, kênh Đầu tư xanh & Công nghệ. #diemtintuan #CBAM #shorts",
+  "script": {
+   "title": "Điểm tin tuần",
+   "source": "Nguồn: SteelOrbis, GMK Center (29/12/2026); Ủy ban châu Âu; Thông tư 81/2026/TT-BXD. Cập nhật đến 30/12/2026.",
+   "scenes": [
+    {
+     "big": "3 tin chủ xưởng nên biết đầu năm",
+     "small": "Cập nhật đến 30/12/2026",
+     "say": "Ba tin chủ xưởng nên biết đầu năm. Thông tin cập nhật đến ngày ba mươi tháng mười hai."
+    },
+    {
+     "big": "EU hạ mức CO2 mặc định của thép Ai Cập",
+     "small": "Quy định (EU) 2026/2865, từ 1/1/2027",
+     "say": "Tin thứ nhất. EU hạ mạnh mức CO hai mặc định của thép Ai Cập, áp dụng từ ngày một tháng một."
+    },
+    {
+     "big": "Thép cuộn cán nóng: 4,049 còn 0,734",
+     "small": "Tấn CO2 mỗi tấn thép, chưa gồm phần cộng thêm",
+     "say": "Với thép cuộn cán nóng, mức này giảm từ hơn bốn tấn, xuống còn khoảng không phẩy bảy tấn CO hai cho mỗi tấn thép."
+    },
+    {
+     "big": "Nhờ nộp số liệu đáng tin cậy",
+     "small": "Bốn nước đề nghị, hai nước đủ số liệu",
+     "say": "Bốn nước đề nghị xem lại, nhưng chỉ hai nước nộp được số liệu đáng tin cậy. Có số liệu thật thì mới có lợi thế."
+    },
+    {
+     "big": "EUDR: đã áp dụng từ 30/12/2026",
+     "small": "Gỗ, cà phê, cao su sang EU cần tọa độ vùng trồng",
+     "say": "Tin thứ hai. Quy định chống phá rừng của EU đã bắt đầu áp dụng. Hàng gỗ, cà phê, cao su cần có tọa độ vùng nguyên liệu."
+    },
+    {
+     "big": "Vật liệu xây dựng: dán nhãn năng lượng",
+     "small": "Kính, sơn, tôn lợp: từ 2029. Vật liệu không nung, tấm trần: từ 2031",
+     "say": "Tin thứ ba. Kính, sơn tường và tôn lợp bán trong nước, sẽ phải dán nhãn năng lượng từ năm hai nghìn không trăm hai mươi chín. Gạch không nung, tấm trần thì từ năm hai nghìn không trăm ba mươi mốt."
+    },
+    {
+     "big": "Tin nào liên quan đến xưởng bạn?",
+     "small": "Nguồn đầy đủ trong phần mô tả",
+     "say": "Tin nào liên quan đến xưởng anh chị nhất? Hãy để lại bình luận nhé."
+    }
+   ]
+  }
+ },
+ {
+  "file": "2027-01-04_gia-chung-chi-cbam_vi",
+  "date": "2027-01-04",
+  "time": "11:30 GMT+07:00",
+  "youtube_title": "CBAM cho xưởng, Tập 3: giá chứng chỉ được tính thế nào?",
+  "youtube_description": "Giá chứng chỉ CBAM lấy theo bình quân đấu giá hạn ngạch EU ETS. Năm 2026: quý 1 75,36 euro, quý 2 75,28 euro, quý 3 82,32 euro. Từ 2027 công bố hằng tuần. Số chứng chỉ phải nộp còn được điều chỉnh, không nhân thẳng với toàn bộ CO2.\nNguồn: https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en\nThông tin tham khảo, không phải tư vấn pháp lý hay khuyến nghị mua bán.\nGiọng đọc tổng hợp bằng AI (VieNeu-TTS, mã nguồn mở).\nAn Thuận Phát Vina, kênh Đầu tư xanh & Công nghệ. #CBAM #xuatkhau #shorts",
+  "script": {
+   "title": "CBAM cho xưởng – Tập 3",
+   "source": "Nguồn: Ủy ban châu Âu, trang giá chứng chỉ CBAM. Thông tin tham khảo, không khuyến nghị mua bán.",
+   "scenes": [
+    {
+     "big": "Tiền CBAM: con số từ đâu ra?",
+     "small": "Cách EU tính giá chứng chỉ",
+     "say": "Khách châu Âu hay nhắc tới tiền CBAM. Vậy con số đó từ đâu ra?"
+    },
+    {
+     "big": "1 chứng chỉ = 1 tấn CO2",
+     "small": "Theo giá đấu giá hạn ngạch trong EU",
+     "say": "Mỗi chứng chỉ ứng với một tấn CO hai. Giá lấy theo bình quân các phiên đấu giá hạn ngạch phát thải trong EU."
+    },
+    {
+     "big": "Quý 1: 75,36 euro. Quý 3: 82,32 euro",
+     "small": "Năm 2026: mỗi quý một giá",
+     "say": "Năm hai nghìn không trăm hai mươi sáu, mỗi quý có một giá. Quý một khoảng bảy mươi lăm euro, quý ba lên hơn tám mươi hai euro."
+    },
+    {
+     "big": "Từ 2027: mỗi tuần một giá",
+     "small": "Khó đoán hơn với đơn hàng dài ngày",
+     "say": "Từ năm hai nghìn không trăm hai mươi bảy, giá được công bố mỗi tuần. Đơn hàng dài ngày sẽ khó đoán hơn."
+    },
+    {
+     "big": "Đừng nhân thẳng với toàn bộ CO2",
+     "small": "Còn điều chỉnh theo hạn ngạch miễn phí",
+     "say": "Lưu ý, không thể lấy giá này nhân thẳng với toàn bộ CO hai của lô hàng, vì số chứng chỉ phải nộp còn được điều chỉnh."
+    },
+    {
+     "big": "Xưởng giảm được: CO2 mỗi tấn hàng",
+     "small": "Hỏi rõ ai chịu chênh lệch giá",
+     "say": "Người mua chứng chỉ là nhà nhập khẩu. Phần xưởng làm được là giảm CO hai trên mỗi tấn hàng, và hỏi rõ ai chịu chênh lệch giá."
+    }
+   ]
+  }
+ },
+ {
+  "file": "2027-01-05_vay-xanh-hay-lien-ket_vi",
+  "date": "2027-01-05",
+  "time": "11:30 GMT+07:00",
+  "youtube_title": "Vay xanh hay vay liên kết bền vững: xưởng hợp loại nào?",
+  "youtube_description": "Vay xanh gắn với dự án xanh cụ thể. Vay liên kết bền vững gắn với chỉ tiêu, lãi thường giảm khi đạt và tăng khi không đạt. Ngân hàng tại Việt Nam có thể có điều kiện riêng.\nNguồn: LMA, Green Loan Principles và Sustainability-Linked Loan Principles (26/3/2025), https://lma.eu.com/application/files/1917/4298/0817/Green_Loan_Principles_-_26_March_2025.pdf\nThông tin tham khảo, không phải tư vấn tài chính hay khuyến nghị vay vốn.\nGiọng đọc tổng hợp bằng AI (VieNeu-TTS, mã nguồn mở).\nAn Thuận Phát Vina, kênh Đầu tư xanh & Công nghệ. #vayxanh #taichinhxanh #shorts",
+  "script": {
+   "title": "Dòng tiền xanh",
+   "source": "Nguồn: LMA, Green Loan Principles và Sustainability-Linked Loan Principles (26/3/2025). Không phải tư vấn tài chính.",
+   "scenes": [
+    {
+     "big": "Vay xanh hay vay liên kết bền vững?",
+     "small": "Hai loại này khác hẳn nhau",
+     "say": "Vay xanh, và vay liên kết bền vững. Nghe giống nhau, nhưng khác hẳn. Xưởng của anh chị hợp với loại nào?"
+    },
+    {
+     "big": "Vay xanh: nhìn vào việc dùng tiền",
+     "small": "Điện mặt trời, tiết kiệm điện, nước thải",
+     "say": "Vay xanh thì tiền phải dùng cho dự án xanh, như điện mặt trời, tiết kiệm năng lượng, hay xử lý nước thải."
+    },
+    {
+     "big": "Vay liên kết: nhìn vào kết quả",
+     "small": "Ví dụ: CO2 trên mỗi tấn sản phẩm",
+     "say": "Vay liên kết bền vững thì tiền dùng cho hoạt động chung, nhưng phải đạt chỉ tiêu, ví dụ giảm CO hai trên mỗi tấn sản phẩm."
+    },
+    {
+     "big": "Đạt: lãi thường giảm. Không đạt: thường tăng",
+     "small": "Bên độc lập xác minh mỗi năm",
+     "say": "Đạt chỉ tiêu, lãi thường giảm. Không đạt, lãi thường tăng. Mỗi năm phải có bên độc lập xác minh."
+    },
+    {
+     "big": "Có dự án rõ: hỏi vay xanh trước",
+     "small": "Chưa có số liệu: khoan nhận chỉ tiêu CO2",
+     "say": "Nếu có dự án rõ ràng, hãy hỏi vay xanh trước. Nếu chưa có số liệu một năm, thì khoan nhận chỉ tiêu CO hai."
+    },
+    {
+     "big": "Hỏi ngân hàng 3 câu",
+     "small": "Tiêu chí nào? Ai trả phí xác minh? Lãi tăng bao nhiêu?",
+     "say": "Hỏi ngân hàng ba câu. Tiêu chí xanh theo văn bản nào? Ai trả phí xác minh? Và không đạt thì lãi tăng bao nhiêu?"
+    }
+   ]
+  }
+ },
+ {
+  "file": "2027-01-06_co2-moi-san-pham_vi",
+  "date": "2027-01-06",
+  "time": "11:30 GMT+07:00",
+  "youtube_title": "Một sản phẩm bao nhiêu CO2? Cách chia cho xưởng nhiều mặt hàng",
+  "youtube_description": "Cách phân bổ CO2 khi xưởng làm nhiều mặt hàng: đo riêng nếu được, không thì chia theo khối lượng hoặc số lượng. Ví dụ minh họa chỉ gồm điện: 20.000 kWh, 10.000 kg hàng, khoảng 1,24 kg CO2 mỗi kg.\nkiemtracarbon.com là công cụ lập báo cáo, không phải đơn vị thẩm định.\nNguồn: Deloitte tóm tắt GHG Protocol; Công văn 11232/BNNMT-BĐKH.\nThông tin tham khảo, không phải tư vấn pháp lý.\nGiọng đọc tổng hợp bằng AI (VieNeu-TTS, mã nguồn mở).\nAn Thuận Phát Vina, kênh Đầu tư xanh & Công nghệ. #tinhCO2 #huongdanxuong #shorts",
+  "script": {
+   "title": "Hướng dẫn xưởng",
+   "source": "Nguồn: Deloitte tóm tắt GHG Protocol; Công văn 11232/BNNMT-BĐKH. Ví dụ minh họa, chỉ gồm điện.",
+   "scenes": [
+    {
+     "big": "Một sản phẩm bao nhiêu CO2?",
+     "small": "Xưởng nhiều mặt hàng, một công tơ",
+     "say": "Khách hỏi, một sản phẩm này bao nhiêu CO hai? Xưởng làm nhiều mặt hàng mà chỉ có một công tơ, thì tính sao?"
+    },
+    {
+     "big": "Tốt nhất: lắp công tơ phụ",
+     "small": "Đo riêng được thì không phải chia",
+     "say": "Tốt nhất là lắp công tơ phụ cho từng dây chuyền. Đo riêng được, thì không phải chia."
+    },
+    {
+     "big": "Phải chia: theo cân nặng hoặc số cái",
+     "small": "Ép nhựa: cân nặng. May, lắp ráp: số cái",
+     "say": "Nếu phải chia, hãy chọn thước đo sát với mức dùng điện. Ép nhựa thì chia theo cân nặng. May và lắp ráp thì chia theo số cái."
+    },
+    {
+     "big": "20.000 kWh = 12.374 kg CO2",
+     "small": "Ví dụ xưởng ép nhựa, một tháng",
+     "say": "Ví dụ xưởng ép nhựa, một tháng dùng hai mươi nghìn ki lô oát giờ. Tính ra khoảng mười hai nghìn bốn trăm ki lô gam CO hai."
+    },
+    {
+     "big": "Mỗi kg hàng: khoảng 1,24 kg CO2",
+     "small": "Chia cho 10.000 kg hàng làm ra",
+     "say": "Tháng đó làm ra mười nghìn ki lô gam hàng. Vậy mỗi ki lô gam hàng khoảng một phẩy hai bốn ki lô gam CO hai."
+    },
+    {
+     "big": "Ghi rõ cách chia khi gửi khách",
+     "small": "kiemtracarbon.com: công cụ lập báo cáo, không phải đơn vị thẩm định",
+     "say": "Khi gửi khách, hãy ghi rõ cách chia, và ghi là chỉ gồm điện. Cần tính tổng phát thải, anh chị thử kiểm tra carbon chấm com. Đây là công cụ lập báo cáo, không phải đơn vị thẩm định."
+    }
+   ]
+  }
+ },
+ {
+  "file": "2027-01-07_dien-mat-troi-tap-2_vi",
+  "date": "2027-01-07",
+  "time": "11:30 GMT+07:00",
+  "youtube_title": "Điện mặt trời mái xưởng, Tập 2: thủ tục nộp ở đâu?",
+  "youtube_description": "Theo Nghị định 58/2025 sửa bởi Nghị định 243/2026: hạ áp thông báo UBND cấp xã (Mẫu 01); trung áp trở lên không bán điện dư thông báo UBND cấp tỉnh (Mẫu 02); trung áp trở lên có bán điện dư phải đăng ký (Mẫu 03). Thông báo trước ít nhất 10 ngày làm việc.\nNguồn: văn bản hợp nhất 52, https://storage-vnportal.vnpt.vn/gov-tnn/7350/FileQuanTriTinTuc/VBHN%2052%20Nghi%20dinh%2058%20va%20ND%20243%2030.6.pdf\nThông tin tham khảo, không phải tư vấn pháp lý.\nGiọng đọc tổng hợp bằng AI (VieNeu-TTS, mã nguồn mở).\nAn Thuận Phát Vina, kênh Đầu tư xanh & Công nghệ. #dienmattroi #nhaxuong #shorts",
+  "script": {
+   "title": "Điện mặt trời mái xưởng – Tập 2",
+   "source": "Nguồn: Nghị định 58/2025/NĐ-CP, sửa bởi Nghị định 243/2026/NĐ-CP (văn bản hợp nhất 52). Thông tin tham khảo.",
+   "scenes": [
+    {
+     "big": "Lắp điện mặt trời: nộp giấy tờ ở đâu?",
+     "small": "Quy định áp dụng từ 26/6/2026",
+     "say": "Lắp điện mặt trời trên mái xưởng thì nộp giấy tờ ở đâu, và chờ bao lâu?"
+    },
+    {
+     "big": "Hạ áp: thông báo UBND cấp xã",
+     "small": "Mẫu 01",
+     "say": "Xưởng đấu nối hạ áp, thì gửi thông báo đến ủy ban nhân dân cấp xã."
+    },
+    {
+     "big": "Trung áp, không bán điện: báo cấp tỉnh",
+     "small": "Mẫu 02",
+     "say": "Xưởng đấu nối trung áp trở lên, không bán điện dư, thì gửi thông báo đến ủy ban nhân dân cấp tỉnh."
+    },
+    {
+     "big": "Trung áp, có bán điện: phải đăng ký",
+     "small": "Mẫu 03, có giấy chứng nhận mới được lắp",
+     "say": "Còn nếu trung áp mà có bán điện dư, thì phải đăng ký, và chờ giấy chứng nhận rồi mới lắp."
+    },
+    {
+     "big": "Gửi trước ít nhất 10 ngày làm việc",
+     "small": "Bán điện dư: tối đa 50% sản lượng",
+     "say": "Thông báo phải gửi trước khi lắp ít nhất mười ngày làm việc. Điện dư được bán thông thường không quá năm mươi phần trăm sản lượng."
+    },
+    {
+     "big": "Kiểm tra phòng cháy và mái trước",
+     "small": "Xem hợp đồng mua điện: hạ áp hay trung áp?",
+     "say": "Trước khi ký hợp đồng, hãy kiểm tra phòng cháy và kết cấu mái. Và xem hợp đồng mua điện, để biết mình là hạ áp hay trung áp."
+    }
+   ]
+  }
+ },
+ {
+  "file": "2027-01-08_gia-carbon-dong-nam-a_vi",
+  "date": "2027-01-08",
+  "time": "11:30 GMT+07:00",
+  "youtube_title": "Giá carbon Đông Nam Á: 5 nước đang làm đến đâu?",
+  "youtube_description": "Singapore thu 45 đô la Singapore mỗi tấn (2026–2027), Thái Lan 200 baht trong thuế xăng dầu, Indonesia có sàn giao dịch, Malaysia hoãn (thông tin đến cuối tháng 10/2026), Việt Nam thí điểm đến hết 2028.\nNguồn: https://www.nccs.gov.sg/singapores-climate-action/mitigation-efforts/carbontax/ ; https://www.iisd.org/articles/insight/carbon-pricing-asean-region-moving-ambition-architecture\nThông tin tham khảo, không phải tư vấn đầu tư.\nGiọng đọc tổng hợp bằng AI (VieNeu-TTS, mã nguồn mở).\nAn Thuận Phát Vina, kênh Đầu tư xanh & Công nghệ. #giacarbon #ASEAN #shorts",
+  "script": {
+   "title": "Giá carbon Đông Nam Á",
+   "source": "Nguồn: NCCS Singapore; IISD (19/6/2026); TNGlobal (8/4/2026); Enviliance; tổng hợp về Malaysia (27/10/2026).",
+   "scenes": [
+    {
+     "big": "Đông Nam Á tính giá carbon đến đâu?",
+     "small": "So sánh 5 nước",
+     "say": "Các nước Đông Nam Á đang tính giá carbon đến đâu? Ta so sánh nhanh năm nước."
+    },
+    {
+     "big": "Singapore: 45 đô la Singapore mỗi tấn",
+     "small": "Mức của 2026–2027, khoảng 50 cơ sở chịu thuế",
+     "say": "Singapore đã thu thuế carbon. Mức hiện nay là bốn mươi lăm đô la Singapore mỗi tấn, áp dụng cho khoảng năm mươi cơ sở lớn."
+    },
+    {
+     "big": "Thái Lan: 200 baht mỗi tấn",
+     "small": "Nằm trong thuế xăng dầu, từ tháng 4/2025",
+     "say": "Thái Lan đưa mức hai trăm baht mỗi tấn CO hai vào thuế xăng dầu, từ tháng tư năm hai nghìn không trăm hai mươi lăm."
+    },
+    {
+     "big": "Indonesia: có sàn giao dịch carbon",
+     "small": "Hệ thống bắt buộc với ngành phát thải cao",
+     "say": "Indonesia có sàn giao dịch carbon, và hệ thống bắt buộc cho các ngành phát thải cao, như điện."
+    },
+    {
+     "big": "Malaysia hoãn. Việt Nam thí điểm",
+     "small": "Việt Nam dự kiến vận hành chính thức từ 2029",
+     "say": "Malaysia hoãn thuế carbon, chưa có ngày mới. Còn Việt Nam đang thí điểm, dự kiến vận hành chính thức từ năm hai nghìn không trăm hai mươi chín."
+    },
+    {
+     "big": "Xưởng nhỏ: chuẩn bị số liệu trước",
+     "small": "Bảng điện, nhiên liệu của năm 2026",
+     "say": "Xưởng nhỏ chưa phải đối tượng trực tiếp, nhưng khách có thể hỏi số liệu. Hãy chuẩn bị sẵn bảng điện và nhiên liệu của năm vừa rồi."
+    }
+   ]
+  }
+ },
+ {
+  "file": "2027-01-09_ecovadis-cdp-sbti_vi",
+  "date": "2027-01-09",
+  "time": "11:30 GMT+07:00",
+  "youtube_title": "EcoVadis, CDP, SBTi khác nhau thế nào? Phân biệt nhanh",
+  "youtube_description": "EcoVadis chấm cách quản lý (4 nhóm, 21 tiêu chí). CDP là nơi công bố số liệu môi trường, chấm từ D đến A. SBTi kiểm tra mục tiêu giảm phát thải.\nkiemtracarbon.com là công cụ lập báo cáo, không phải đơn vị thẩm định.\nNguồn: https://ecovadis.com/our-methodology ; https://cdp.net/en/scores/cdp-scores-explained ; https://docs.sbtiservices.com/resources/FAQsforSMEs.pdf\nThông tin tham khảo, không phải tư vấn pháp lý.\nGiọng đọc tổng hợp bằng AI (VieNeu-TTS, mã nguồn mở).\nAn Thuận Phát Vina, kênh Đầu tư xanh & Công nghệ. #EcoVadis #CDP #SBTi #shorts",
+  "script": {
+   "title": "Phân biệt nhanh",
+   "source": "Nguồn: EcoVadis; CDP; SBTi Services, hỏi đáp cho doanh nghiệp nhỏ và vừa (bản 6.2, 7/2026). Thông tin tham khảo.",
+   "scenes": [
+    {
+     "big": "EcoVadis, CDP, SBTi: khác nhau thế nào?",
+     "small": "Khách hỏi cái nào, làm cái đó",
+     "say": "Khách hỏi EcoVadis, CDP, rồi SBTi. Ba cái tên này khác nhau thế nào?"
+    },
+    {
+     "big": "EcoVadis: chấm cách bạn quản lý",
+     "small": "4 nhóm, 21 tiêu chí, dựa trên giấy tờ",
+     "say": "EcoVadis chấm điểm cách công ty quản lý, về môi trường, lao động, đạo đức và mua hàng. Điểm dựa trên giấy tờ chứng minh."
+    },
+    {
+     "big": "CDP: công bố số liệu môi trường",
+     "small": "Chấm từ D đến A",
+     "say": "CDP là nơi công bố số liệu môi trường, theo yêu cầu của khách mua lớn hoặc nhà đầu tư. Bài nộp được chấm từ D đến A."
+    },
+    {
+     "big": "SBTi: kiểm tra mục tiêu giảm CO2",
+     "small": "Có lối đi riêng cho doanh nghiệp nhỏ và vừa",
+     "say": "SBTi kiểm tra mục tiêu giảm phát thải của công ty. Doanh nghiệp nhỏ và vừa có lối đi riêng, nhưng vẫn phải trả phí."
+    },
+    {
+     "big": "Cả ba đều cần số liệu điện, nhiên liệu",
+     "small": "Chưa có số liệu thì khoan nộp phí",
+     "say": "Cả ba đều cần cùng một nền, là số liệu điện và nhiên liệu. Chưa có số liệu, thì khoan nộp phí cho bên nào."
+    },
+    {
+     "big": "Hỏi lại khách: bắt buộc hay khuyến khích?",
+     "small": "kiemtracarbon.com: công cụ lập báo cáo, không phải đơn vị thẩm định",
+     "say": "Hãy hỏi lại khách, yêu cầu này bắt buộc hay khuyến khích. Rồi tính tổng CO hai trước, có thể thử ở kiểm tra carbon chấm com. Đây là công cụ lập báo cáo, không phải đơn vị thẩm định."
+    }
+   ]
+  }
+ }
+]
